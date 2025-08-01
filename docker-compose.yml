@@ -1,0 +1,14 @@
+version: "3.8"
+
+services:
+  api-logger:
+    build:
+      context: ./
+      dockerfile: Dockerfile
+    image: api-logger
+    container_name: backend
+    ports:
+      - 5001:5001
+    environment:
+      - ASPNETCORE_ENVIRONMENT=Development
+  
